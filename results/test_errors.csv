@@ -1,0 +1,23 @@
+text,label,predicted,confidence
+What is the policy on academic integrity?,general,deadlines,0.575
+Can I get an xetension on the lab report?,deadlines,grading,0.972
+I need some help,general,technical,0.417
+hey what is the policy on academic integrity?,general,deadlines,0.656
+I want to withdraw from the networks course pls help,general,course_materials,0.634
+Are the lecture 4 slides up yet?,course_materials,technical,0.805
+What file formats does the upload accept thanks,technical,course_materials,0.731
+"excuse me, i need someone to look at my assignment 1 marking again thanks",grading,deadlines,0.995
+past exams CSE323,course_materials,deadlines,0.406
+lecture 1 recording please,course_materials,technical,0.68
+Is there a group chat for the database course thanks,general,course_materials,0.553
+What file formats does the upload accept asap,technical,course_materials,0.534
+past exams computer networks please,course_materials,grading,0.389
+past exams the OS course pls help,course_materials,deadlines,0.388
+I need some help please,general,technical,0.561
+hey what mark did I receive for assignment 1?,grading,deadlines,0.723
+is there a group chat for the database course asap,general,course_materials,0.577
+"hello, i need some help pls help",general,technical,0.87
+what file formats does the upload accept?,technical,course_materials,0.794
+Are the lecture 3 slides up yet pls help,course_materials,technical,0.992
+What coursse did I finish?,general,grading,0.605
+quick question: what is the aim of cse322?,general,course_materials,0.584

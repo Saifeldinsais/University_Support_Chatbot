@@ -1,0 +1,271 @@
+{
+  "passed": 14,
+  "total": 14,
+  "scenarios": [
+    {
+      "test": "Grading",
+      "expected": "Grading Agent, with a real grade lookup",
+      "passed": true,
+      "turns": [
+        {
+          "message": "What did I get on assignment 1?",
+          "reply": "You scored 9 out of 10 on Assignment 1 in CSE321.",
+          "predicted_intent": "grading",
+          "confidence": 0.9996176958084106,
+          "selected_agent": "grading",
+          "tools_used": [
+            "get_enrolled_courses",
+            "check_grade"
+          ],
+          "provider": "groq-backup"
+        }
+      ]
+    },
+    {
+      "test": "Grading policy",
+      "expected": "Grading Agent + RAG",
+      "passed": true,
+      "turns": [
+        {
+          "message": "How much is the final worth?",
+          "reply": "The final exam counts for 30 % of the total grade in CSE321 (Operating Systems) and for 25 % in CSE322 (Database Systems).",
+          "predicted_intent": "grading",
+          "confidence": 0.9977971315383911,
+          "selected_agent": "grading",
+          "tools_used": [
+            "get_enrolled_courses",
+            "search_docs"
+          ],
+          "provider": "groq-backup"
+        }
+      ]
+    },
+    {
+      "test": "Deadline",
+      "expected": "Deadlines Agent, with a real date lookup",
+      "passed": true,
+      "turns": [
+        {
+          "message": "When is the CSE321 project due?",
+          "reply": "The CSE321 project is due on Tuesday, 1 December 2026.",
+          "predicted_intent": "deadlines",
+          "confidence": 0.9999940395355225,
+          "selected_agent": "deadlines",
+          "tools_used": [
+            "check_deadline"
+          ],
+          "provider": "groq-backup"
+        }
+      ]
+    },
+    {
+      "test": "Late policy",
+      "expected": "Deadlines Agent + RAG",
+      "passed": true,
+      "turns": [
+        {
+          "message": "Can I submit late?",
+          "reply": "Yes, you can submit late for assignments and the final project, but only up to three days after the due date. After that the submission is closed and you\u2019ll receive a zero. For the final project, each late day costs 10 % of the maximum mark (the demo slot cannot be late).",
+          "predicted_intent": "deadlines",
+          "confidence": 0.9999856948852539,
+          "selected_agent": "deadlines",
+          "tools_used": [
+            "search_docs",
+            "get_enrolled_courses"
+          ],
+          "provider": "groq-backup"
+        }
+      ]
+    },
+    {
+      "test": "Technical",
+      "expected": "Technical Agent + RAG",
+      "passed": true,
+      "turns": [
+        {
+          "message": "My LMS upload fails.",
+          "reply": "Here are the steps to try:\n\n1. Check that the file is not larger than the LMS limit, is an accepted file type, and its name contains only standard characters.  \n2. Make sure your internet connection is stable.  \n3. Try uploading again in a different browser.  \n4. If it still fails, take a screenshot of the error and send it to the IT help desk before the deadline.",
+          "predicted_intent": "technical",
+          "confidence": 0.9999974966049194,
+          "selected_agent": "technical",
+          "tools_used": [
+            "search_docs"
+          ],
+          "provider": "groq-backup"
+        }
+      ]
+    },
+    {
+      "test": "Materials",
+      "expected": "Course Materials Agent",
+      "passed": true,
+      "turns": [
+        {
+          "message": "Where are lecture 5 slides?",
+          "reply": "The slides for lecture 5 of each of your courses are on the LMS course page.  \nIn the \u201cLectures\u201d section you\u2019ll find a PDF for lecture 5 (posted by 18:00 the day before the lecture).  \nThe same applies to CSE321 (Process Synchronization) and CSE322 (SQL Basics).",
+          "predicted_intent": "course_materials",
+          "confidence": 0.9999958276748657,
+          "selected_agent": "course_materials",
+          "tools_used": [
+            "get_enrolled_courses",
+            "get_course_materials",
+            "search_docs"
+          ],
+          "provider": "groq-backup"
+        }
+      ]
+    },
+    {
+      "test": "General",
+      "expected": "General Agent",
+      "passed": true,
+      "turns": [
+        {
+          "message": "Who teaches CSE321?",
+          "reply": "CSE321 is taught by Dr. Mona Hassan. Her office is room C-214 in the Computer and Systems Engineering building, and you can reach her at mona.hassan@cse.university.example.",
+          "predicted_intent": "general",
+          "confidence": 0.9999152421951294,
+          "selected_agent": "general",
+          "tools_used": [
+            "search_docs"
+          ],
+          "provider": "groq-backup"
+        }
+      ]
+    },
+    {
+      "test": "Low confidence",
+      "expected": "General fallback",
+      "passed": true,
+      "turns": [
+        {
+          "message": "assignment",
+          "reply": "Sure! In CSE321 you have three assignments:\n\n1. **Assignment 1 \u2013 Processes & system calls**  \n2. **Assignment 2 \u2013 Threads & CPU scheduling**  \n3. **Assignment 3 \u2013 Synchronization & deadlocks**\n\nThe handouts for each assignment are in the \u201cAssignments\u201d section of the course site and are posted two weeks before the due date. Solutions appear four days after the due date, once the late-submission window closes. Each assignment comes with a rubric that explains how written and programming questions are graded. If you need more details, let me know!",
+          "predicted_intent": "deadlines",
+          "confidence": 0.375469833612442,
+          "selected_agent": "general",
+          "tools_used": [
+            "get_enrolled_courses",
+            "search_docs"
+          ],
+          "provider": "groq-backup"
+        }
+      ]
+    },
+    {
+      "test": "Memory",
+      "expected": "Context retained in the follow-up",
+      "passed": true,
+      "turns": [
+        {
+          "message": "When is the CSE321 project due?",
+          "reply": "The CSE321 project is due on Tuesday, 1 December 2026.",
+          "predicted_intent": "deadlines",
+          "confidence": 0.9999940395355225,
+          "selected_agent": "deadlines",
+          "tools_used": [
+            "check_deadline"
+          ],
+          "provider": "groq-backup"
+        },
+        {
+          "message": "What about Assignment 2?",
+          "reply": "Assignment 2 for CSE321 is due on Saturday, 24 October 2026.",
+          "predicted_intent": "grading",
+          "confidence": 0.6598032116889954,
+          "selected_agent": "deadlines",
+          "tools_used": [
+            "check_deadline"
+          ],
+          "provider": "groq-backup"
+        }
+      ]
+    },
+    {
+      "test": "Invalid record: unknown student",
+      "expected": "Controlled error",
+      "passed": true,
+      "turns": [
+        {
+          "message": "What did I get on the midterm in CSE321?",
+          "reply": "I couldn\u2019t find a student with ID 2025999 in the records. Please double-check the ID you entered (it should be seven digits, e.g., 2025001). If you\u2019re sure it\u2019s correct, you might want to contact the registrar\u2019s office or the IT help desk for assistance.",
+          "predicted_intent": "grading",
+          "confidence": 0.9999890327453613,
+          "selected_agent": "grading",
+          "tools_used": [
+            "check_grade"
+          ],
+          "provider": "groq-backup"
+        }
+      ]
+    },
+    {
+      "test": "Invalid record: unknown course",
+      "expected": "Controlled error",
+      "passed": true,
+      "turns": [
+        {
+          "message": "When is the CSE999 midterm?",
+          "reply": "I\u2019m sorry, but I can only help with CSE321, CSE322, and CSE323.",
+          "predicted_intent": "deadlines",
+          "confidence": 0.9871653318405151,
+          "selected_agent": "deadlines",
+          "tools_used": [],
+          "provider": "groq-backup"
+        }
+      ]
+    },
+    {
+      "test": "Provider failure: main model down",
+      "expected": "The backup Groq model answers",
+      "passed": true,
+      "turns": [
+        {
+          "message": "When is the CSE321 project due?",
+          "reply": "The CSE321 project is due on Tuesday, 1 December 2026.",
+          "predicted_intent": "deadlines",
+          "confidence": 0.9999940395355225,
+          "selected_agent": "deadlines",
+          "tools_used": [
+            "check_deadline"
+          ],
+          "provider": "groq-backup"
+        }
+      ]
+    },
+    {
+      "test": "Provider failure: Groq unreachable",
+      "expected": "Local fallback, or a safe response",
+      "passed": true,
+      "turns": [
+        {
+          "message": "Who teaches CSE321?",
+          "reply": "Dr. Mona Hassan teaches CSE321. Her office is room C-214 in the Computer and Systems Engineering building. You can reach her at mona.hassan@cse.university.example.",
+          "predicted_intent": "general",
+          "confidence": 0.9999152421951294,
+          "selected_agent": "general",
+          "tools_used": [
+            "search_docs"
+          ],
+          "provider": "ollama"
+        }
+      ]
+    },
+    {
+      "test": "Provider failure: every provider down",
+      "expected": "Safe response",
+      "passed": true,
+      "turns": [
+        {
+          "message": "When is the CSE321 project due?",
+          "reply": "The assistant cannot reach its language model right now. Please try again in a minute.",
+          "predicted_intent": "deadlines",
+          "confidence": 0.9999940395355225,
+          "selected_agent": "deadlines",
+          "tools_used": [],
+          "provider": null
+        }
+      ]
+    }
+  ]
+}

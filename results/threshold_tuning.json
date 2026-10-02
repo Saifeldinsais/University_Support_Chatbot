@@ -1,0 +1,209 @@
+{
+  "split": "val",
+  "messages": 300,
+  "chosen_threshold": 0.65,
+  "best_routing_accuracy": 0.9566666666666667,
+  "sweep": [
+    {
+      "threshold": 0.0,
+      "routing_accuracy": 0.9566666666666667,
+      "fallbacks": 0,
+      "fixed": 0,
+      "broken": 0
+    },
+    {
+      "threshold": 0.5,
+      "routing_accuracy": 0.9566666666666667,
+      "fallbacks": 6,
+      "fixed": 1,
+      "broken": 1
+    },
+    {
+      "threshold": 0.55,
+      "routing_accuracy": 0.9566666666666667,
+      "fallbacks": 10,
+      "fixed": 1,
+      "broken": 1
+    },
+    {
+      "threshold": 0.6,
+      "routing_accuracy": 0.9566666666666667,
+      "fallbacks": 10,
+      "fixed": 1,
+      "broken": 1
+    },
+    {
+      "threshold": 0.65,
+      "routing_accuracy": 0.95,
+      "fallbacks": 14,
+      "fixed": 1,
+      "broken": 3
+    },
+    {
+      "threshold": 0.7,
+      "routing_accuracy": 0.95,
+      "fallbacks": 16,
+      "fixed": 1,
+      "broken": 3
+    },
+    {
+      "threshold": 0.75,
+      "routing_accuracy": 0.94,
+      "fallbacks": 22,
+      "fixed": 1,
+      "broken": 6
+    },
+    {
+      "threshold": 0.8,
+      "routing_accuracy": 0.9333333333333333,
+      "fallbacks": 28,
+      "fixed": 1,
+      "broken": 8
+    },
+    {
+      "threshold": 0.85,
+      "routing_accuracy": 0.9333333333333333,
+      "fallbacks": 34,
+      "fixed": 3,
+      "broken": 10
+    },
+    {
+      "threshold": 0.9,
+      "routing_accuracy": 0.9233333333333333,
+      "fallbacks": 39,
+      "fixed": 3,
+      "broken": 13
+    },
+    {
+      "threshold": 0.95,
+      "routing_accuracy": 0.9066666666666666,
+      "fallbacks": 48,
+      "fixed": 3,
+      "broken": 18
+    }
+  ],
+  "follow_up_messages": 24,
+  "follow_up_sweep": [
+    {
+      "threshold": 0.0,
+      "threshold_only": {
+        "follow_ups_kept": 14,
+        "switches_allowed": 287
+      },
+      "with_openers": {
+        "follow_ups_kept": 22,
+        "switches_allowed": 287
+      }
+    },
+    {
+      "threshold": 0.5,
+      "threshold_only": {
+        "follow_ups_kept": 16,
+        "switches_allowed": 283
+      },
+      "with_openers": {
+        "follow_ups_kept": 22,
+        "switches_allowed": 283
+      }
+    },
+    {
+      "threshold": 0.55,
+      "threshold_only": {
+        "follow_ups_kept": 16,
+        "switches_allowed": 280
+      },
+      "with_openers": {
+        "follow_ups_kept": 22,
+        "switches_allowed": 280
+      }
+    },
+    {
+      "threshold": 0.6,
+      "threshold_only": {
+        "follow_ups_kept": 16,
+        "switches_allowed": 280
+      },
+      "with_openers": {
+        "follow_ups_kept": 22,
+        "switches_allowed": 280
+      }
+    },
+    {
+      "threshold": 0.65,
+      "threshold_only": {
+        "follow_ups_kept": 16,
+        "switches_allowed": 277
+      },
+      "with_openers": {
+        "follow_ups_kept": 22,
+        "switches_allowed": 277
+      }
+    },
+    {
+      "threshold": 0.7,
+      "threshold_only": {
+        "follow_ups_kept": 17,
+        "switches_allowed": 275
+      },
+      "with_openers": {
+        "follow_ups_kept": 22,
+        "switches_allowed": 275
+      }
+    },
+    {
+      "threshold": 0.75,
+      "threshold_only": {
+        "follow_ups_kept": 18,
+        "switches_allowed": 270
+      },
+      "with_openers": {
+        "follow_ups_kept": 22,
+        "switches_allowed": 270
+      }
+    },
+    {
+      "threshold": 0.8,
+      "threshold_only": {
+        "follow_ups_kept": 18,
+        "switches_allowed": 266
+      },
+      "with_openers": {
+        "follow_ups_kept": 22,
+        "switches_allowed": 266
+      }
+    },
+    {
+      "threshold": 0.85,
+      "threshold_only": {
+        "follow_ups_kept": 18,
+        "switches_allowed": 263
+      },
+      "with_openers": {
+        "follow_ups_kept": 22,
+        "switches_allowed": 263
+      }
+    },
+    {
+      "threshold": 0.9,
+      "threshold_only": {
+        "follow_ups_kept": 19,
+        "switches_allowed": 258
+      },
+      "with_openers": {
+        "follow_ups_kept": 22,
+        "switches_allowed": 258
+      }
+    },
+    {
+      "threshold": 0.95,
+      "threshold_only": {
+        "follow_ups_kept": 22,
+        "switches_allowed": 249
+      },
+      "with_openers": {
+        "follow_ups_kept": 22,
+        "switches_allowed": 249
+      }
+    }
+  ]
+}

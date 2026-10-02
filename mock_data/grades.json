@@ -1,0 +1,362 @@
+{
+  "2025001": {
+    "CSE321": {
+      "assignment_1": 9,
+      "assignment_2": 8.5,
+      "assignment_3": null,
+      "midterm": 16,
+      "project": null,
+      "final": null
+    },
+    "CSE322": {
+      "assignment_1": 7,
+      "assignment_2": 9,
+      "assignment_3": null,
+      "midterm": 14.5,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025002": {
+    "CSE322": {
+      "assignment_1": 10,
+      "assignment_2": 9.5,
+      "assignment_3": null,
+      "midterm": 19,
+      "project": null,
+      "final": null
+    },
+    "CSE323": {
+      "assignment_1": 8,
+      "assignment_2": 9,
+      "assignment_3": null,
+      "midterm": 21,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025003": {
+    "CSE321": {
+      "assignment_1": 6,
+      "assignment_2": 7.5,
+      "assignment_3": null,
+      "midterm": 11,
+      "project": null,
+      "final": null
+    },
+    "CSE322": {
+      "assignment_1": 8,
+      "assignment_2": 6.5,
+      "assignment_3": null,
+      "midterm": 13,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025004": {
+    "CSE322": {
+      "assignment_1": 9,
+      "assignment_2": 0,
+      "assignment_3": null,
+      "midterm": 17,
+      "project": null,
+      "final": null
+    },
+    "CSE323": {
+      "assignment_1": 7.5,
+      "assignment_2": 8,
+      "assignment_3": null,
+      "midterm": 18.5,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025005": {
+    "CSE322": {
+      "assignment_1": 10,
+      "assignment_2": 10,
+      "assignment_3": null,
+      "midterm": 19.5,
+      "project": null,
+      "final": null
+    },
+    "CSE323": {
+      "assignment_1": 9.5,
+      "assignment_2": 9,
+      "assignment_3": null,
+      "midterm": 23,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025006": {
+    "CSE321": {
+      "assignment_1": 7,
+      "assignment_2": 5,
+      "assignment_3": null,
+      "midterm": 13,
+      "project": null,
+      "final": null
+    },
+    "CSE322": {
+      "assignment_1": 5,
+      "assignment_2": 5.5,
+      "assignment_3": null,
+      "midterm": 14.5,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025007": {
+    "CSE322": {
+      "assignment_1": 6.5,
+      "assignment_2": 6,
+      "assignment_3": null,
+      "midterm": 11.5,
+      "project": null,
+      "final": null
+    },
+    "CSE323": {
+      "assignment_1": 6,
+      "assignment_2": 5,
+      "assignment_3": null,
+      "midterm": 17,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025008": {
+    "CSE321": {
+      "assignment_1": 5,
+      "assignment_2": 4.5,
+      "assignment_3": null,
+      "midterm": 9.5,
+      "project": null,
+      "final": null
+    },
+    "CSE322": {
+      "assignment_1": 5,
+      "assignment_2": 6.5,
+      "assignment_3": null,
+      "midterm": 10.5,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025009": {
+    "CSE322": {
+      "assignment_1": 5,
+      "assignment_2": 6.5,
+      "assignment_3": null,
+      "midterm": 9,
+      "project": null,
+      "final": null
+    },
+    "CSE323": {
+      "assignment_1": 6,
+      "assignment_2": 5,
+      "assignment_3": null,
+      "midterm": 15,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025010": {
+    "CSE321": {
+      "assignment_1": 7,
+      "assignment_2": 6.5,
+      "assignment_3": null,
+      "midterm": 14,
+      "project": null,
+      "final": null
+    },
+    "CSE322": {
+      "assignment_1": 7.5,
+      "assignment_2": 7,
+      "assignment_3": null,
+      "midterm": 11.5,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025011": {
+    "CSE322": {
+      "assignment_1": 6.5,
+      "assignment_2": 5.5,
+      "assignment_3": null,
+      "midterm": 9,
+      "project": null,
+      "final": null
+    },
+    "CSE323": {
+      "assignment_1": 6.5,
+      "assignment_2": 5.5,
+      "assignment_3": null,
+      "midterm": 14.5,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025012": {
+    "CSE321": {
+      "assignment_1": 8.5,
+      "assignment_2": 9,
+      "assignment_3": null,
+      "midterm": 20,
+      "project": null,
+      "final": null
+    },
+    "CSE322": {
+      "assignment_1": 8.5,
+      "assignment_2": 10,
+      "assignment_3": null,
+      "midterm": 16.5,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025013": {
+    "CSE322": {
+      "assignment_1": 8.5,
+      "assignment_2": 9.5,
+      "assignment_3": null,
+      "midterm": 18,
+      "project": null,
+      "final": null
+    },
+    "CSE323": {
+      "assignment_1": 0,
+      "assignment_2": 7.5,
+      "assignment_3": null,
+      "midterm": 18.5,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025014": {
+    "CSE321": {
+      "assignment_1": 7.5,
+      "assignment_2": 6.5,
+      "assignment_3": null,
+      "midterm": 17,
+      "project": null,
+      "final": null
+    },
+    "CSE322": {
+      "assignment_1": 7.5,
+      "assignment_2": 8,
+      "assignment_3": null,
+      "midterm": 13.5,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025015": {
+    "CSE322": {
+      "assignment_1": 5,
+      "assignment_2": 6,
+      "assignment_3": null,
+      "midterm": 11,
+      "project": null,
+      "final": null
+    },
+    "CSE323": {
+      "assignment_1": 6,
+      "assignment_2": 6,
+      "assignment_3": null,
+      "midterm": 17.5,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025016": {
+    "CSE321": {
+      "assignment_1": 8.5,
+      "assignment_2": 9,
+      "assignment_3": null,
+      "midterm": 17,
+      "project": null,
+      "final": null
+    },
+    "CSE322": {
+      "assignment_1": 9.5,
+      "assignment_2": 10,
+      "assignment_3": null,
+      "midterm": 17,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025017": {
+    "CSE322": {
+      "assignment_1": 8,
+      "assignment_2": 7.5,
+      "assignment_3": null,
+      "midterm": 18.5,
+      "project": null,
+      "final": null
+    },
+    "CSE323": {
+      "assignment_1": 8,
+      "assignment_2": 8,
+      "assignment_3": null,
+      "midterm": 21,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025018": {
+    "CSE321": {
+      "assignment_1": 6,
+      "assignment_2": 6,
+      "assignment_3": null,
+      "midterm": 12,
+      "project": null,
+      "final": null
+    },
+    "CSE322": {
+      "assignment_1": 6.5,
+      "assignment_2": 5.5,
+      "assignment_3": null,
+      "midterm": 10,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025019": {
+    "CSE322": {
+      "assignment_1": 4.5,
+      "assignment_2": 5.5,
+      "assignment_3": null,
+      "midterm": 10,
+      "project": null,
+      "final": null
+    },
+    "CSE323": {
+      "assignment_1": 6,
+      "assignment_2": 5.5,
+      "assignment_3": null,
+      "midterm": 15,
+      "project": null,
+      "final": null
+    }
+  },
+  "2025020": {
+    "CSE321": {
+      "assignment_1": 8.5,
+      "assignment_2": 8.5,
+      "assignment_3": null,
+      "midterm": 17.5,
+      "project": null,
+      "final": null
+    },
+    "CSE322": {
+      "assignment_1": 9.5,
+      "assignment_2": 10,
+      "assignment_3": null,
+      "midterm": 20,
+      "project": null,
+      "final": null
+    }
+  }
+}

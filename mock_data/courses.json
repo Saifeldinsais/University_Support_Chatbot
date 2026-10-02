@@ -1,0 +1,35 @@
+{
+  "CSE321": {
+    "name": "Operating Systems",
+    "max_marks": {
+      "assignment_1": 10,
+      "assignment_2": 10,
+      "assignment_3": 10,
+      "midterm": 20,
+      "project": 20,
+      "final": 30
+    }
+  },
+  "CSE322": {
+    "name": "Database Systems",
+    "max_marks": {
+      "assignment_1": 10,
+      "assignment_2": 10,
+      "assignment_3": 10,
+      "midterm": 20,
+      "project": 25,
+      "final": 25
+    }
+  },
+  "CSE323": {
+    "name": "Computer Networks",
+    "max_marks": {
+      "assignment_1": 10,
+      "assignment_2": 10,
+      "assignment_3": 10,
+      "midterm": 25,
+      "project": 15,
+      "final": 30
+    }
+  }
+}

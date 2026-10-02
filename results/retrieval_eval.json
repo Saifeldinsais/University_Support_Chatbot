@@ -1,0 +1,30 @@
+{
+  "tuning": {
+    "questions": 52,
+    "top1_hits": 49,
+    "top3_hits": 52,
+    "top1_rate": 0.9423076923076923,
+    "top3_rate": 1.0,
+    "misses": []
+  },
+  "held_out": {
+    "questions": 30,
+    "top1_hits": 26,
+    "top3_hits": 29,
+    "top1_rate": 0.8666666666666667,
+    "top3_rate": 0.9666666666666667,
+    "misses": [
+      {
+        "question": "Who decides whether I get extra days for the CSE322 project?",
+        "expected": [
+          "extension_and_makeup_policy.md"
+        ],
+        "retrieved": [
+          "CSE322_materials.md",
+          "registration_and_enrollment.md",
+          "CSE322_syllabus.md"
+        ]
+      }
+    ]
+  }
+}

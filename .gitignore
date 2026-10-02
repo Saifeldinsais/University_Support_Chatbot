@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated vector index (rebuild with: python -m rag.build_rag)
+rag/faiss_index/
+
+# OS / editor
+.DS_Store
+.vscode/
